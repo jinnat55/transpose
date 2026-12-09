@@ -1,0 +1,195 @@
+{
+  "E1": {
+    "depth": 10,
+    "rows": [
+      {
+        "preset": "London System",
+        "color": "white",
+        "lines": 13,
+        "prepared_positions": 18,
+        "tree_holes": 96,
+        "graph_holes": 79,
+        "rescued_mass_pct": 0.65,
+        "tree_exit_pct": 96.3,
+        "graph_exit_pct": 95.98,
+        "top10_holes": 10,
+        "lines_to_close_tree": 62,
+        "moves_to_close_graph": 10
+      },
+      {
+        "preset": "Queen's Gambit (White)",
+        "color": "white",
+        "lines": 49,
+        "prepared_positions": 52,
+        "tree_holes": 213,
+        "graph_holes": 179,
+        "rescued_mass_pct": 10.71,
+        "tree_exit_pct": 93.07,
+        "graph_exit_pct": 88.65,
+        "top10_holes": 10,
+        "lines_to_close_tree": 29,
+        "moves_to_close_graph": 10
+      },
+      {
+        "preset": "Ruy Lopez (White)",
+        "color": "white",
+        "lines": 93,
+        "prepared_positions": 76,
+        "tree_holes": 99,
+        "graph_holes": 97,
+        "rescued_mass_pct": 0.71,
+        "tree_exit_pct": 88.33,
+        "graph_exit_pct": 87.99,
+        "top10_holes": 10,
+        "lines_to_close_tree": 14,
+        "moves_to_close_graph": 10
+      },
+      {
+        "preset": "Italian Game (White)",
+        "color": "white",
+        "lines": 42,
+        "prepared_positions": 44,
+        "tree_holes": 82,
+        "graph_holes": 82,
+        "rescued_mass_pct": 0.0,
+        "tree_exit_pct": 86.27,
+        "graph_exit_pct": 86.27,
+        "top10_holes": 10,
+        "lines_to_close_tree": 43,
+        "moves_to_close_graph": 10
+      },
+      {
+        "preset": "Sicilian Najdorf (Black)",
+        "color": "black",
+        "lines": 18,
+        "prepared_positions": 14,
+        "tree_holes": 68,
+        "graph_holes": 68,
+        "rescued_mass_pct": 0.0,
+        "tree_exit_pct": 86.46,
+        "graph_exit_pct": 86.46,
+        "top10_holes": 10,
+        "lines_to_close_tree": 30,
+        "moves_to_close_graph": 10
+      },
+      {
+        "preset": "Caro-Kann (Black)",
+        "color": "black",
+        "lines": 66,
+        "prepared_positions": 50,
+        "tree_holes": 136,
+        "graph_holes": 124,
+        "rescued_mass_pct": 15.81,
+        "tree_exit_pct": 93.83,
+        "graph_exit_pct": 88.86,
+        "top10_holes": 10,
+        "lines_to_close_tree": 136,
+        "moves_to_close_graph": 10
+      },
+      {
+        "preset": "French Defense (Black)",
+        "color": "black",
+        "lines": 85,
+        "prepared_positions": 53,
+        "tree_holes": 170,
+        "graph_holes": 152,
+        "rescued_mass_pct": 2.06,
+        "tree_exit_pct": 88.82,
+        "graph_exit_pct": 88.57,
+        "top10_holes": 10,
+        "lines_to_close_tree": 101,
+        "moves_to_close_graph": 10
+      },
+      {
+        "preset": "King's Indian (Black)",
+        "color": "black",
+        "lines": 66,
+        "prepared_positions": 57,
+        "tree_holes": 85,
+        "graph_holes": 79,
+        "rescued_mass_pct": 1.86,
+        "tree_exit_pct": 93.74,
+        "graph_exit_pct": 93.29,
+        "top10_holes": 10,
+        "lines_to_close_tree": 67,
+        "moves_to_close_graph": 10
+      },
+      {
+        "preset": "Slav Defense (Black)",
+        "color": "black",
+        "lines": 32,
+        "prepared_positions": 31,
+        "tree_holes": 93,
+        "graph_holes": 92,
+        "rescued_mass_pct": 0.02,
+        "tree_exit_pct": 97.83,
+        "graph_exit_pct": 97.81,
+        "top10_holes": 10,
+        "lines_to_close_tree": 45,
+        "moves_to_close_graph": 10
+      },
+      {
+        "preset": "Scandinavian (Black)",
+        "color": "black",
+        "lines": 6,
+        "prepared_positions": 5,
+        "tree_holes": 61,
+        "graph_holes": 61,
+        "rescued_mass_pct": 0.0,
+        "tree_exit_pct": 92.9,
+        "graph_exit_pct": 92.9,
+        "top10_holes": 10,
+        "lines_to_close_tree": 12,
+        "moves_to_close_graph": 10
+      }
+    ]
+  },
+  "E3": {
+    "audit_cold_ms": 59.8,
+    "audit_warm_ms": 11.5,
+    "move_orders_ms": 12.3,
+    "move_orders_found": 200
+  },
+  "E2": {
+    "train_games": 277400,
+    "test_games": 172651,
+    "buckets": {
+      "plies 2-5": {
+        "moves_tested": 688074,
+        "tree_top1": 0.4811,
+        "graph_top1": 0.4819,
+        "graph_top3": 0.7872,
+        "tree_position_seen": 0.9951,
+        "graph_position_seen": 0.9969,
+        "top1_gain_ci95": [
+          0.0005,
+          0.0009
+        ]
+      },
+      "plies 6-9": {
+        "moves_tested": 684121,
+        "tree_top1": 0.3974,
+        "graph_top1": 0.4358,
+        "graph_top3": 0.6752,
+        "tree_position_seen": 0.8128,
+        "graph_position_seen": 0.899,
+        "top1_gain_ci95": [
+          0.0378,
+          0.0395
+        ]
+      },
+      "plies 10-14": {
+        "moves_tested": 849031,
+        "tree_top1": 0.1524,
+        "graph_top1": 0.2455,
+        "graph_top3": 0.3485,
+        "tree_position_seen": 0.3086,
+        "graph_position_seen": 0.5184,
+        "top1_gain_ci95": [
+          0.0924,
+          0.0941
+        ]
+      }
+    }
+  }
+}

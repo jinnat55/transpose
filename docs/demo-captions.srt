@@ -1,0 +1,67 @@
+1
+00:00:03,250 --> 00:00:06,941
+Every chess player has holes in their opening repertoire.
+
+2
+00:00:06,941 --> 00:00:10,696
+Transpose finds them, as a graph, in a single Relate file.
+
+3
+00:00:11,148 --> 00:00:14,007
+Here is a Queen's Gambit repertoire for White.
+
+4
+00:00:14,007 --> 00:00:15,064
+Forty-nine lines.
+
+5
+00:00:15,064 --> 00:00:21,154
+Against everyone in the data, eighty-nine percent of games leave it at a position nobody prepared.
+
+6
+00:00:21,605 --> 00:00:23,569
+Now prepare for one opponent.
+
+7
+00:00:23,569 --> 00:00:34,064
+Pick a real player from the data, and a single hole takes eighty-four percent of his games: the King's Indian, one d four, knight f six, two c four, g six.
+
+8
+00:00:34,523 --> 00:00:40,527
+Add a reply, and Relate audits it inside a transaction, shows the gain, then rolls it back.
+
+9
+00:00:40,527 --> 00:00:43,099
+Your saved repertoire is never touched.
+
+10
+00:00:43,556 --> 00:00:45,773
+The key idea is transpositions.
+
+11
+00:00:45,773 --> 00:00:52,639
+Players reach this position by one d four d five two c four e six, or by one d four e six first.
+
+12
+00:00:52,639 --> 00:00:55,357
+A move-order reader calls that a hole.
+
+13
+00:00:55,357 --> 00:00:59,577
+In Relate both paths merge into one node, so it is covered.
+
+14
+00:01:00,035 --> 00:01:09,870
+Does merging help? On held-out games, it finds statistics for twice as many positions deep in the opening, and predicts the next move nine points more often.
+
+15
+00:01:10,332 --> 00:01:15,640
+It is also an M C P server, so an agent can audit a repertoire for you.
+
+16
+00:01:15,640 --> 00:01:16,387
+Transpose.
+
+17
+00:01:16,387 --> 00:01:19,228
+One Relate file, open source, no keys.
