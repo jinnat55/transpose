@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transpose — repertoire audit on a Relate graph</title>
+<link rel="stylesheet" href="/static/style.css">
+</head><body>
+<div class="bg"></div>
+<header>
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 34 34"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cf5d0"/><stop offset="1" stop-color="#6c8cff"/></linearGradient></defs><circle cx="6" cy="8" r="3.2" fill="url(#g)"/><circle cx="6" cy="26" r="3.2" fill="url(#g)"/><circle cx="27" cy="17" r="4.6" fill="url(#g)"/><path d="M9 9 Q18 10 23 15.5 M9 25 Q18 24 23 18.5" stroke="url(#g)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+  <div><h1>Transpose</h1><p>Audit your opening repertoire as a graph</p></div></div>
+  <div class="chips" id="chips"></div>
+</header>
+<main>
+  <section class="panel controls">
+    <h2>Repertoire</h2>
+    <label>Preset<select id="preset"></select></label>
+    <div class="row">
+      <label>You play<select id="color"><option>white</option><option>black</option></select></label>
+      <label>Depth <b id="depthv">10</b><input id="depth" type="range" min="4" max="14" value="10"></label>
+    </div>
+    <label>Opponent <span class="hint">(optional: blend a real player's habits)</span><select id="opp"><option value="">Everyone (rating ≥1400)</option></select></label>
+    <label>Add an opening by name <span class="hint">full-text search in Relate</span><input id="find" type="text" placeholder="e.g. najdorf poisoned"></label>
+    <div id="found" class="found"></div>
+    <textarea id="text" spellcheck="false" placeholder="Paste PGN or one line per row, e.g. 1. d4 d5 2. c4 e6"></textarea>
+    <button id="run" class="primary">Find the holes</button>
+    <div id="err" class="err"></div>
+  </section>
+
+  <section class="center">
+    <div class="cards" id="cards"></div>
+    <div class="panel"><h2>Where your preparation ends <span class="hint">share of games still inside your repertoire, by ply</span></h2><div id="chart"></div></div>
+    <div class="panel"><h2>Biggest holes <span class="hint">you are to move, nothing prepared</span></h2><div id="holes" class="holes"></div></div>
+    <div class="panel"><h2>Transpositions that save you <span class="hint">a move-order reader flags these as holes; the graph knows they are covered</span></h2><div id="rescued" class="holes"></div></div>
+  </section>
+
+  <section class="side">
+    <div class="panel board-panel">
+      <h2 id="ptitle">Pick a hole</h2>
+      <div class="stage"><div class="board" id="board"></div></div>
+      <div id="pmeta" class="pmeta"></div>
+    </div>
+    <div class="panel"><h2>Move orders → one node <span class="hint">transpositions Relate merges</span></h2><div id="orders"></div><pre id="cypher" class="cypher"></pre></div>
+    <div class="panel"><h2>What if I add a line? <span class="hint">runs inside a Relate transaction, then rolls back</span></h2>
+      <input id="wline" placeholder="1. d4 Nf6 2. c4 e6 3. Nc3 Bb4">
+      <button id="wbtn">Try it</button><div id="wres"></div></div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
