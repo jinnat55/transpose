@@ -1,0 +1,30 @@
+{
+  "positions": 66212,
+  "moves": 89345,
+  "openings": 3865,
+  "families": 149,
+  "vectors": 5957,
+  "players": 12,
+  "player_moves": 7634,
+  "games": 277400,
+  "min_n": 5,
+  "bytes": 56061952,
+  "train_months": [
+    "2013_06",
+    "2013_07"
+  ],
+  "top_players": [
+    "D31283",
+    "Grga1",
+    "Murali",
+    "Nikvol",
+    "beet-er",
+    "bmv",
+    "chesss4",
+    "sakrat",
+    "shueardm",
+    "tonin1",
+    "troepianiz",
+    "wer"
+  ]
+}
