@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transpose-chess"
+version = "0.1.0"
+description = "Audit an opening repertoire as a graph. Built on Relate (Neo4j's embedded graph database)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = ["relate-db>=1.6", "python-chess>=1.10", "duckdb>=1.0", "flask>=3", "mcp>=1.2"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+transpose = "transpose.cli:main"
+transpose-mcp = "transpose.mcp_server:mcp.run"
+transpose-web = "transpose.web.app:main"
+
+[tool.setuptools.packages.find]
+include = ["transpose*"]
+
+[tool.setuptools.package-data]
+"transpose.web" = ["static/*"]
