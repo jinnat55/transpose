@@ -1,0 +1,9 @@
+data/
+store/*.rl
+!store/*.rl.gz.part*
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
